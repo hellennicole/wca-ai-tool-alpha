@@ -1,1 +1,1 @@
-# wca-ai-tool-cvreviewer
+# wca-ai-tool-business-emailwriter
